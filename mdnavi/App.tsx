@@ -16,9 +16,9 @@ export default function App() {
       <Provider>
         <NavigationContainer>
           <Stack.Navigator 
-            initialRouteName="Home" 
+            initialRouteName="Home"
             screenOptions={{
-              header: (props) => <AppBar {...props} />,
+              header: ({ navigation, route, options, back }) => <AppBar {...{ navigation, route, options, back }} />
             }}>
             <Stack.Screen name="Home" component={HomeScreen} />
             <Stack.Screen name="Second" component={SecondScreen} />
